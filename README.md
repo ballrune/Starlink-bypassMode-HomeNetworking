@@ -4,6 +4,8 @@
 
 This guide shows exactly how I replaced the Starlink router with my own router (a **UniFi Security Gateway**) and my own **mesh Wi-Fi** (Mercusys), using Starlink's **Bypass Mode**. It explains every step: what to click, what to plug in, and how to tell it worked.
 
+> ✅ **Result:** Xbox NAT type went from problems to **Open (All services available)**, and EA FC Squad Battles works again.
+
 You don't need to be a network expert. Do the steps in order, and check the "✅ How to know it worked" box after each chapter before moving on.
 
 ![After: one router, mesh Wi-Fi](images/02-after.svg)
@@ -343,7 +345,7 @@ Go through this list. Every line should be ✔.
 | IPv6 works | https://test-ipv6.com | 10/10, or close to it |
 | UPnP is running | chapter 7 check | `miniupnpd` on 1900/5351 |
 | Starlink app / dish still reachable | Starlink app on home Wi-Fi, or open http://192.168.100.1 | dish stats show |
-| **Xbox NAT** | Xbox: **Settings → General → Network settings → Test NAT type** | **Open** or **Moderate** |
+| **Xbox NAT** | Xbox: **Settings → General → Network settings → Test NAT type** | **Open** or **Moderate** (I got **Open: All services available**) |
 
 > 💡 The Starlink dish is still reachable at **`192.168.100.1`** (also `dishy.starlink.com`) in bypass mode. The USG sends that traffic out through the Starlink connection, so the Starlink app and browser extensions for dish stats keep working. **Per-device usage** no longer shows in Starlink, because the Starlink router isn't routing anymore. Use the client list in UniFi instead.
 
@@ -371,7 +373,8 @@ Be honest with yourself here: **bypass mode does not give you a public IPv4 addr
 
 What you **do** get:
 
-- ✔ No more double NAT inside your home
+- ✔ No more double NAT inside your home: my Xbox shows **NAT type Open** even though Starlink's CGNAT is still there
+- ✔ EA FC Squad Battles works again
 - ✔ UPnP the Xbox can use
 - ✔ Real, public **IPv6** for every device
 - ✔ Full control: client list, fixed addresses, DNS, traffic per device
