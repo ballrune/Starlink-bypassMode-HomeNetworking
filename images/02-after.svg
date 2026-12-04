@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+  </defs>
+  <text x="450" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">AFTER: one home router (the USG), Wi-Fi only from the mesh</text>
+
+  <!-- top row -->
+  <ellipse cx="95" cy="130" rx="70" ry="42" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="95" y="135" text-anchor="middle" font-size="17" font-weight="700" fill="#075985">Internet</text>
+  <line x1="168" y1="130" x2="214" y2="130" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="218" y="80" width="190" height="100" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="313" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">Starlink network</text>
+  <text x="313" y="132" text-anchor="middle" font-size="13" fill="#92400e">CGNAT for IPv4 (still)</text>
+  <text x="313" y="152" text-anchor="middle" font-size="13" fill="#92400e">real IPv6 ✔</text>
+  <line x1="410" y1="130" x2="456" y2="130" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="460" y="80" width="190" height="100" rx="12" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+  <text x="555" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Starlink Mini</text>
+  <text x="555" y="132" text-anchor="middle" font-size="13" fill="#374151">BYPASS MODE</text>
+  <text x="555" y="152" text-anchor="middle" font-size="13" fill="#374151">Wi-Fi off, just a "modem"</text>
+  <line x1="652" y1="130" x2="698" y2="130" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+  <text x="675" y="118" text-anchor="middle" font-size="11" fill="#6b7280">cable</text>
+
+  <rect x="702" y="70" width="170" height="120" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="787" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">UniFi USG</text>
+  <text x="787" y="118" text-anchor="middle" font-size="12" fill="#166534">the ONLY router</text>
+  <text x="787" y="138" text-anchor="middle" font-size="12" fill="#166534">DHCP · UPnP · IPv6</text>
+  <text x="787" y="158" text-anchor="middle" font-size="12" fill="#166534">192.168.1.1</text>
+  <text x="787" y="178" text-anchor="middle" font-size="11" fill="#166534">WAN 1 ← Starlink</text>
+
+  <!-- down from USG LAN1 -->
+  <line x1="787" y1="192" x2="787" y2="262" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+  <text x="797" y="232" font-size="11" fill="#6b7280">LAN 1 → cable</text>
+
+  <rect x="672" y="266" width="230" height="96" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="787" y="294" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">Mesh box 1 (main)</text>
+  <text x="787" y="316" text-anchor="middle" font-size="13" fill="#5b21b6">ACCESS POINT MODE</text>
+  <text x="787" y="338" text-anchor="middle" font-size="12" fill="#5b21b6">Wi-Fi only, no routing</text>
+
+  <!-- wireless to nodes -->
+  <line x1="672" y1="320" x2="482" y2="320" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="577" y="310" text-anchor="middle" font-size="11" fill="#7c3aed">wireless mesh</text>
+  <line x1="787" y1="364" x2="787" y2="424" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="797" y="400" font-size="11" fill="#7c3aed">wireless mesh</text>
+
+  <rect x="252" y="272" width="230" height="96" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="367" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">Mesh box 2</text>
+  <text x="367" y="322" text-anchor="middle" font-size="12" fill="#5b21b6">power only</text>
+  <text x="367" y="342" text-anchor="middle" font-size="12" fill="#5b21b6">LAN port → PC</text>
+
+  <rect x="672" y="428" width="230" height="80" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="787" y="458" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">Mesh box 3</text>
+  <text x="787" y="480" text-anchor="middle" font-size="12" fill="#5b21b6">power only</text>
+
+  <!-- PC -->
+  <line x1="367" y1="370" x2="367" y2="424" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+  <text x="377" y="402" font-size="11" fill="#6b7280">cable</text>
+  <rect x="242" y="428" width="250" height="96" rx="12" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+  <text x="367" y="456" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">PC (Linux + Docker)</text>
+  <text x="367" y="478" text-anchor="middle" font-size="12" fill="#374151">runs UniFi OS Server</text>
+  <text x="367" y="498" text-anchor="middle" font-size="12" fill="#374151">fixed address 192.168.1.6</text>
+
+  <!-- Xbox & phones -->
+  <rect x="30" y="272" width="190" height="96" rx="12" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+  <text x="125" y="302" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Xbox, phones, TV</text>
+  <text x="125" y="324" text-anchor="middle" font-size="12" fill="#374151">on the mesh Wi-Fi</text>
+  <text x="125" y="344" text-anchor="middle" font-size="12" fill="#374151">get 192.168.1.x</text>
+  <line x1="222" y1="320" x2="250" y2="320" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="5 5"/>
+</svg>

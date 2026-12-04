@@ -1,0 +1,44 @@
+---
+services:
+  unifi-os-server:
+    image: ghcr.io/lemker/unifi-os-server@sha256:c0136d42d238b9574d93676aada3f61971ffb6bcbe2a3050627a9fa7ced7c878 # pinned: UOS 5.1.42 + Network 10.6, last version that supports USG
+    container_name: unifi-os-server
+    cgroup: host
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+    extra_hosts:
+      host.docker.internal: host-gateway
+    tmpfs:
+      - /run:exec
+      - /run/lock
+      - /tmp:exec
+      - /var/lib/journal
+      - /var/opt/unifi/tmp:size=64m
+    environment:
+      - UOS_SYSTEM_IP=192.168.1.6   # <- the fixed LAN address of the PC that runs this
+    volumes:
+      - /sys/fs/cgroup:/sys/fs/cgroup:rw
+      - ./persistent:/persistent
+      - ./var-log:/var/log
+      - ./data:/data
+      - ./srv:/srv
+      - ./var-lib-unifi:/var/lib/unifi
+      - ./var-lib-mongodb:/var/lib/mongodb
+      - ./etc-rabbitmq-ssl:/etc/rabbitmq/ssl
+    ports:
+      - 11443:443
+      - 5005:5005 # Optional
+      - 9543:9543 # Optional
+      - 6789:6789 # Optional
+      - 8080:8080
+      - 8444:8444 # Optional
+      - 3478:3478/udp
+      - 5514:5514/udp # Optional
+      - 10003:10003/udp
+      - 127.0.0.1:11084:11084 # Optional
+      - 5671:5671 # Optional
+      - 8880:8880 # Optional
+      - 8881:8881 # Optional
+      - 8882:8882 # Optional
+    restart: unless-stopped

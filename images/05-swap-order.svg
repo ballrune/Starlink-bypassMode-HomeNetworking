@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+  </defs>
+  <text x="450" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">Swap day: do it in THIS order (internet is down ~15 min)</text>
+  <g font-size="14">
+    <g>
+      <rect x="40" y="70" width="250" height="110" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+      <circle cx="72" cy="100" r="18" fill="#0284c7"/><text x="72" y="106" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+      <text x="100" y="98" fill="#075985" font-weight="700">UniFi server running</text>
+      <text x="60" y="130" fill="#0c4a6e">PC on, open</text>
+      <text x="60" y="152" fill="#0c4a6e">https://localhost:11443</text>
+    </g>
+    <line x1="292" y1="125" x2="322" y2="125" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+    <g>
+      <rect x="325" y="70" width="250" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+      <circle cx="357" cy="100" r="18" fill="#d97706"/><text x="357" y="106" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+      <text x="385" y="98" fill="#92400e" font-weight="700">Bypass mode ON</text>
+      <text x="345" y="130" fill="#78350f">Starlink app → Settings</text>
+      <text x="345" y="152" fill="#78350f">→ Router → Bypass</text>
+    </g>
+    <line x1="577" y1="125" x2="607" y2="125" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+    <g>
+      <rect x="610" y="70" width="250" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+      <circle cx="642" cy="100" r="18" fill="#d97706"/><text x="642" y="106" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+      <text x="670" y="98" fill="#92400e" font-weight="700">Starlink → USG</text>
+      <text x="630" y="130" fill="#78350f">cable into the port</text>
+      <text x="630" y="152" fill="#78350f">marked WAN 1</text>
+    </g>
+    <path d="M735,182 L735,215 L165,215 L165,240" fill="none" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+    <g>
+      <rect x="40" y="244" width="250" height="110" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <circle cx="72" cy="274" r="18" fill="#16a34a"/><text x="72" y="280" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+      <text x="100" y="272" fill="#14532d" font-weight="700">USG → mesh box 1</text>
+      <text x="60" y="304" fill="#14532d">cable from LAN 1 to</text>
+      <text x="60" y="326" fill="#14532d">the main mesh box</text>
+    </g>
+    <line x1="292" y1="299" x2="322" y2="299" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+    <g>
+      <rect x="325" y="244" width="250" height="110" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <circle cx="357" cy="274" r="18" fill="#16a34a"/><text x="357" y="280" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+      <text x="385" y="272" fill="#14532d" font-weight="700">Power on USG</text>
+      <text x="345" y="304" fill="#14532d">wait 2–3 minutes</text>
+      <text x="345" y="326" fill="#14532d">until the lights settle</text>
+    </g>
+    <line x1="577" y1="299" x2="607" y2="299" stroke="#6b7280" stroke-width="3" marker-end="url(#a)"/>
+    <g>
+      <rect x="610" y="244" width="250" height="110" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+      <circle cx="642" cy="274" r="18" fill="#7c3aed"/><text x="642" y="280" text-anchor="middle" fill="#fff" font-weight="700">6</text>
+      <text x="670" y="272" fill="#4c1d95" font-weight="700">Mesh → AP mode</text>
+      <text x="630" y="304" fill="#4c1d95">in the mesh app:</text>
+      <text x="630" y="326" fill="#4c1d95">Operation mode = Access Point</text>
+    </g>
+  </g>
+  <rect x="40" y="380" width="820" height="70" rx="12" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+  <circle cx="72" cy="415" r="18" fill="#374151"/><text x="72" y="421" text-anchor="middle" fill="#fff" font-weight="700" font-size="14">7</text>
+  <text x="100" y="410" font-size="15" fill="#111827" font-weight="700">Re-plug the PC's cable → it gets 192.168.1.6 → check everything (chapter 9)</text>
+  <text x="100" y="434" font-size="13" fill="#374151">If your PC shows 192.168.68.x (or any address that is not 192.168.1.x), the mesh is still in router mode.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="330" fill="#ffffff"/>
+  <text x="450" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">UniFi Security Gateway (USG 3P): which cable goes where</text>
+  <rect x="120" y="70" width="660" height="120" rx="14" fill="#f9fafb" stroke="#374151" stroke-width="2.5"/>
+  <text x="150" y="100" font-size="14" fill="#6b7280">USG (back side, simplified, check the labels on your own unit)</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="170" y="118" width="90" height="52" rx="6" fill="#e5e7eb" stroke="#6b7280"/><text x="215" y="149" fill="#374151">Console</text>
+    <rect x="300" y="118" width="90" height="52" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/><text x="345" y="149" fill="#92400e" font-weight="700">WAN 1</text>
+    <rect x="430" y="118" width="90" height="52" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/><text x="475" y="149" fill="#14532d" font-weight="700">LAN 1</text>
+    <rect x="560" y="118" width="140" height="52" rx="6" fill="#e5e7eb" stroke="#6b7280"/><text x="630" y="149" fill="#374151">WAN 2 / LAN 2</text>
+  </g>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+  </defs>
+  <line x1="345" y1="265" x2="345" y2="176" stroke="#d97706" stroke-width="3" marker-end="url(#a)"/>
+  <text x="345" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">From Starlink</text>
+  <text x="345" y="308" text-anchor="middle" font-size="13" fill="#92400e">(Ethernet port on the Mini)</text>
+  <line x1="475" y1="176" x2="475" y2="265" stroke="#16a34a" stroke-width="3" marker-end="url(#a)"/>
+  <text x="520" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">To main mesh box</text>
+  <text x="520" y="308" text-anchor="middle" font-size="13" fill="#14532d">(or a switch)</text>
+  <text x="680" y="230" text-anchor="middle" font-size="13" fill="#6b7280">leave empty</text>
+</svg>
